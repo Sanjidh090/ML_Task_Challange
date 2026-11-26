@@ -3,7 +3,7 @@ About Anthropic
 
 https://www.linkedin.com/jobs/view/4485786539/?trk=eml-email_job_alert_digest_01-primary_job_list-0-jobcard_body_0_jobid_4485786539_ssid_16127297060_fmid_itkw8z~mwx0dyig~w5_crv_5&refId=kQSUd3sQJHxDhLI3hC%2BV%2Bg%3D%3D&trackingId=viXZu64rGc91RPheQ%2BP%2BTQ%3D%3D
 
-and Garcon
+and https://transformer-circuits.pub/2021/garcon/index.html
 
 Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.
 
